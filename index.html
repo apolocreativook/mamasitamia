@@ -30,8 +30,72 @@ section{padding:90px 0}.section-kicker{color:var(--pink);font-size:11px;font-wei
 .faq{max-width:800px;margin:35px auto 0}.faq details{padding:19px 0;border-bottom:1px solid #ffffff20}.faq summary{cursor:pointer;font-weight:800}.faq p{color:var(--muted);line-height:1.7;font-size:14px}
 footer{padding:45px 0;background:#100a13;border-top:1px solid #ffffff16}.footer-row{display:flex;justify-content:space-between;gap:20px;align-items:center;flex-wrap:wrap}.footer-brand{font-family:"Playfair Display";font-size:25px;color:var(--gold)}footer p{color:#bca9bc;font-size:12px;line-height:1.7}.socials{display:flex;gap:15px;color:#f5c878;font-size:13px}
 .modal{display:none;position:fixed;inset:0;background:#08050bdc;z-index:50;align-items:center;justify-content:center;padding:20px}.modal.open{display:flex}.modal-box{max-width:460px;width:100%;background:#2b1a31;border:1px solid #ffffff2a;border-radius:20px;padding:28px;text-align:center;box-shadow:0 25px 90px #0009}.modal-box h3{font-family:"Playfair Display";font-size:30px;color:var(--gold);margin:10px 0}.modal-box p{color:#e4d3e2;line-height:1.65;font-size:14px}.close{background:#ffffff13;border:1px solid #ffffff30;color:white;border-radius:30px;padding:11px 20px;margin-top:12px}
-@media(max-height:760px) and (min-width:801px){.hero-content{padding:22px 0 18px}.hero h1{font-size:clamp(50px,7vw,82px);margin:15px 0 12px}.hero h1 span{margin-top:8px}.hero p{margin:10px auto 14px;font-size:15px}.hero-meta{margin:16px auto 0}.hero-meta strong{font-size:13px}}\n@media(max-width:800px){.hero{min-height:calc(100svh - 76px)}.hero-content{padding:48px 0 42px}nav{display:none;position:absolute;top:76px;left:0;right:0;background:#1d1022;padding:20px;flex-direction:column;align-items:stretch}.nav.open nav{display:flex}.menu{display:block}.nav-cta{display:none}.about-grid,.ticket-layout{grid-template-columns:1fr}.cast-grid{grid-template-columns:repeat(2,1fr)}.gallery-grid{grid-template-columns:1fr 1fr}.gallery-tile:first-child{grid-column:span 2}.features{grid-template-columns:1fr 1fr}.hero{min-height:600px}}
+@media(max-height:760px) and (min-width:801px){.hero-content{padding:22px 0 18px}.hero h1{font-size:clamp(50px,7vw,82px);margin:15px 0 12px}.hero h1 span{margin-top:8px}.hero p{margin:10px auto 14px;font-size:15px}.hero-meta{margin:16px auto 0}.hero-meta strong{font-size:13px}}
+@media(max-width:800px){.hero{min-height:calc(100svh - 76px)}.hero-content{padding:48px 0 42px}nav{display:none;position:absolute;top:76px;left:0;right:0;background:#1d1022;padding:20px;flex-direction:column;align-items:stretch}.nav.open nav{display:flex}.menu{display:block}.nav-cta{display:none}.about-grid,.ticket-layout{grid-template-columns:1fr}.cast-grid{grid-template-columns:repeat(2,1fr)}.gallery-grid{grid-template-columns:1fr 1fr}.gallery-tile:first-child{grid-column:span 2}.features{grid-template-columns:1fr 1fr}.hero{min-height:600px}}
 @media(max-width:520px){.wrap{width:min(100% - 28px,1160px)}section{padding:68px 0}.cast-grid{gap:12px}.person-photo{height:190px}.person-info{padding:13px}.person-info h3{font-size:15px}.features{grid-template-columns:1fr}.gallery-grid{grid-template-columns:1fr}.gallery-tile:first-child{grid-column:auto}.hero-meta{gap:18px}.hero-meta>div{min-width:40%}.hero h1{font-size:60px}}
+
+/* Ajustes específicos para celulares */
+@media (max-width: 800px) {
+  html, body { width: 100%; overflow-x: hidden; }
+  .wrap { width: min(100% - 32px, 560px); }
+  .nav { min-height: 68px; height: auto; padding: 10px 0; gap: 10px; }
+  .brand { font-size: clamp(18px, 5vw, 23px); white-space: nowrap; }
+  .menu { display: block; flex: 0 0 auto; }
+  nav { display: none; position: absolute; top: 100%; left: 0; right: 0; padding: 18px 22px; background: #1d1022; flex-direction: column; align-items: stretch; gap: 18px; border-top: 1px solid #ffffff18; }
+  .nav.open nav { display: flex; }
+  .nav-cta { display: none; }
+
+  .hero { min-height: calc(100svh - 68px); height: auto; padding: 0; }
+  .hero-content { padding: 54px 0 42px; }
+  .eyebrow { font-size: 10px; letter-spacing: 2.5px; line-height: 1.6; }
+  .hero h1 { font-size: clamp(48px, 14vw, 76px); line-height: .92; margin: 22px 0 16px; overflow-wrap: anywhere; }
+  .hero h1 span { font-size: .62em; letter-spacing: 3px; margin-top: 10px; }
+  .hero p { font-size: 15px; line-height: 1.6; margin: 14px auto 22px; }
+  .hero-actions { flex-direction: column; align-items: stretch; gap: 11px; }
+  .hero-actions a { width: 100%; text-align: center; }
+  .hero-meta { flex-direction: column; align-items: center; gap: 17px; margin-top: 28px; font-size: 12px; }
+  .hero-meta > div { width: 100%; min-width: 0; line-height: 1.5; }
+  .hero-meta strong { font-size: 14px; }
+
+  section { padding: 58px 0; }
+  .about-grid, .ticket-layout { display: grid; grid-template-columns: minmax(0, 1fr); gap: 26px; }
+  .about-grid > div, .ticket-layout > div, .buy-card, .show-card { min-width: 0; width: 100%; }
+  .section-title { font-size: clamp(32px, 9vw, 44px); }
+  .intro { font-size: 15px; line-height: 1.7; }
+  .poster { min-height: 300px; padding: 25px; }
+  .poster h3 { font-size: clamp(42px, 12vw, 58px); }
+
+  .features { display: grid; grid-template-columns: minmax(0, 1fr); gap: 13px; margin-top: 25px; }
+  .feature { width: 100%; min-width: 0; }
+  .cast-grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: 16px; }
+  .person { width: 100%; min-width: 0; }
+  .person-photo { height: 230px; }
+  .gallery-grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: 13px; }
+  .gallery-tile, .gallery-tile:first-child { grid-column: auto; min-height: 170px; }
+
+  .show-card, .buy-card { padding: 20px; border-radius: 17px; }
+  .field { min-width: 0; }
+  .field input, .field select { width: 100%; min-width: 0; font-size: 16px; }
+  .qty-row { align-items: center; flex-wrap: wrap; }
+  .qty-controls { margin-left: auto; }
+  .total { gap: 12px; }
+  .total strong { font-size: 23px; }
+  .pay { font-size: 14px; line-height: 1.4; }
+  .fine { line-height: 1.6; }
+
+  .faq { width: 100%; }
+  .footer-row { flex-direction: column; align-items: flex-start; }
+  .socials { flex-wrap: wrap; }
+}
+@media (max-width: 380px) {
+  .wrap { width: calc(100% - 26px); }
+  .hero-content { padding: 42px 0 34px; }
+  .hero h1 { font-size: 46px; }
+  .hero-meta { gap: 14px; }
+  .show-card, .buy-card { padding: 17px; }
+  .qty-row { gap: 8px; }
+}
+
 </style>
 </head>
 <body>
