@@ -125,8 +125,8 @@ footer{padding:45px 0;background:#100a13;border-top:1px solid #ffffff16}.footer-
    <div class="field"><label for="phone">NÚMERO DE WHATSAPP</label><input id="phone" type="tel" placeholder="351 123 4567" required></div>
    <div class="field qty-row"><div><label>ENTRADAS GENERALES</label><span style="color:var(--muted);font-size:12px">$15.000 cada una</span></div><div class="qty-controls"><button type="button" onclick="changeQty(-1)">−</button><strong id="qty">2</strong><button type="button" onclick="changeQty(1)">+</button></div></div>
    <div class="total"><span>TOTAL</span><strong id="total">$30.000</strong></div>
-   <button class="pay" onclick="demoCheckout()">CONTINUAR CON MERCADO PAGO</button>
-   <p class="fine">DEMO: este botón no realiza cobros. La integración real requiere credenciales de Mercado Pago y un backend seguro para crear y verificar los pagos.</p>
+   <button class="pay" type="button" onclick="requestPurchase()">SOLICITAR COMPRA POR WHATSAPP</button>
+   <p class="fine">Al presionar «Solicitar compra», se abrirá WhatsApp para enviar tu solicitud a la producción de Mamasasa Mía. El equipo se comunicará con vos para indicarte cómo realizar el pago y confirmar tus entradas. La solicitud no implica una reserva ni confirma la compra.</p>
   </div>
  </div>
 </section>
@@ -156,59 +156,68 @@ footer{padding:45px 0;background:#100a13;border-top:1px solid #ffffff16}.footer-
  <div class="modal-box"><div style="font-size:40px">🎭</div><h3 id="modalTitle">¡Ya casi estás ahí!</h3><p id="modalText">Esta es una demostración de la ticketera. Todavía no se realizó ningún cobro ni se reservaron entradas. En la próxima etapa conectaremos Mercado Pago para procesar pagos reales y emitir entradas.</p><button class="close" onclick="closeModal()">ENTENDIDO</button></div>
 </div>
 <script>
-const PRICE=15000;
-let quantity=2;
+const PRICE = 15000;
+let quantity = 2;
 
-function money(n){
-  return n.toLocaleString('es-AR',{style:'currency',currency:'ARS',maximumFractionDigits:0});
+function money(value) {
+  return value.toLocaleString('es-AR', {
+    style: 'currency',
+    currency: 'ARS',
+    maximumFractionDigits: 0
+  });
 }
 
-function updateTotal(){
-  document.getElementById('qty').textContent=quantity;
-  document.getElementById('total').textContent=money(quantity*PRICE);
+function updateTotal() {
+  document.getElementById('qty').textContent = quantity;
+  document.getElementById('total').textContent = money(quantity * PRICE);
 }
 
-function changeQty(delta){
-  quantity=Math.max(1,Math.min(10,quantity+delta));
+function changeQty(delta) {
+  quantity = Math.max(1, Math.min(10, quantity + delta));
   updateTotal();
 }
 
-function requestPurchase(){
-  const name=document.getElementById('name').value.trim();
-  const email=document.getElementById('email').value.trim();
-  const phone=document.getElementById('phone').value.trim();
-  const show=document.getElementById('show').selectedOptions[0].text;
+function requestPurchase() {
+  const name = document.getElementById('name').value.trim();
+  const email = document.getElementById('email').value.trim();
+  const phone = document.getElementById('phone').value.trim();
+  const showSelect = document.getElementById('show');
+  const show = showSelect.options[showSelect.selectedIndex].text;
 
-  if(!name || !email || !phone){
+  if (!name || !email || !phone) {
     alert('Completá tu nombre y apellido, WhatsApp y correo electrónico para continuar.');
     return;
   }
 
-  if(!/^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$/.test(email)){
+  if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
     alert('Ingresá una dirección de correo electrónico válida.');
     document.getElementById('email').focus();
     return;
   }
 
-  const message =
-    '¡Hola! Quisiera solicitar la compra de entradas para Mamasasa Mía.\\n\\n' +
-    '*DATOS DEL COMPRADOR*\\n' +
-    'Nombre y apellido: ' + name + '\\n' +
-    'WhatsApp: ' + phone + '\\n' +
-    'Correo electrónico: ' + email + '\\n\\n' +
-    '*DETALLE DE LA SOLICITUD*\\n' +
-    'Función: ' + show + '\\n' +
-    'Cantidad de entradas: ' + quantity + '\\n' +
-    'Valor por entrada: ' + money(PRICE) + '\\n' +
-    '*Total: ' + money(quantity*PRICE) + '*\\n\\n' +
-    'Quedo a la espera de información para realizar el pago y confirmar mis entradas. ¡Muchas gracias!';
+  const message = [
+    '¡Hola! Quisiera solicitar la compra de entradas para Mamasasa Mía.',
+    '',
+    'DATOS DEL COMPRADOR',
+    'Nombre y apellido: ' + name,
+    'WhatsApp: ' + phone,
+    'Correo electrónico: ' + email,
+    '',
+    'DETALLE DE LA SOLICITUD',
+    'Función: ' + show,
+    'Cantidad de entradas: ' + quantity,
+    'Valor por entrada: ' + money(PRICE),
+    'Total: ' + money(quantity * PRICE),
+    '',
+    'Quedo a la espera de información para realizar el pago y confirmar mis entradas. ¡Muchas gracias!'
+  ].join('\n');
 
-  const whatsappUrl='https://wa.me/5493513487409?text='+encodeURIComponent(message);
-  window.open(whatsappUrl,'_blank');
+  const whatsappUrl = 'https://api.whatsapp.com/send?phone=5493513487409&text=' + encodeURIComponent(message);
+  window.location.href = whatsappUrl;
 }
 
-document.getElementById('phone').addEventListener('input',function(){
-  this.value=this.value.replace(/[^0-9+()\\s-]/g,'');
+document.getElementById('phone').addEventListener('input', function () {
+  this.value = this.value.replace(/[^0-9+()\s-]/g, '');
 });
 
 updateTotal();
