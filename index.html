@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#210f25">
+<title>Mamasita Mía | Una comedia musical bien cordobesa</title>
+<meta name="description" content="Mamasita Mía: una comedia musical con espíritu de Broadway y corazón cordobés. Teatro María Castaña, Córdoba.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#180e1c;--panel:#26162b;--pink:#ef4f91;--gold:#f5c878;--cream:#fff2df;--muted:#cbb8c9;--purple:#6e3d78}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--cream);font-family:"DM Sans",sans-serif}a{color:inherit;text-decoration:none}button{font:inherit;cursor:pointer}.wrap{width:min(1160px,calc(100% - 40px));margin:auto}
+header{position:sticky;top:0;z-index:20;background:rgba(24,14,28,.88);backdrop-filter:blur(14px);border-bottom:1px solid #ffffff18}
+.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-family:"Playfair Display",serif;font-size:25px;font-weight:900;letter-spacing:.5px;color:var(--gold)}.brand span{color:var(--pink)}
+nav{display:flex;gap:25px;align-items:center;font-size:13px;color:#eadce8}nav a:hover{color:var(--gold)}.nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;border:0;border-radius:999px;padding:13px 21px;font-weight:800;background:linear-gradient(135deg,#ff6ca7,#d9367a);color:white;box-shadow:0 8px 30px #e33b7c38}.menu{display:none;background:none;border:1px solid #ffffff35;color:white;border-radius:10px;padding:9px}
+.hero{min-height:680px;display:grid;align-items:center;position:relative;overflow:hidden;background:radial-gradient(ellipse at 50% 15%,#74365f 0,#3c1d3c 36%,#180e1c 76%)}
+.hero:before,.hero:after{content:"";position:absolute;top:-15%;width:20%;height:125%;background:linear-gradient(90deg,#210e25dd,#7a1d4c99,#210e25dd);filter:blur(18px);opacity:.8}.hero:before{left:-9%;transform:rotate(8deg)}.hero:after{right:-9%;transform:rotate(-8deg)}
+.spot{position:absolute;width:420px;height:650px;top:-220px;left:calc(50% - 210px);background:linear-gradient(#ffe7a955,transparent 75%);clip-path:polygon(43% 0,57% 0,100% 100%,0 100%);opacity:.5}
+.hero-content{position:relative;z-index:2;text-align:center;padding:100px 0 90px}.eyebrow{letter-spacing:4px;text-transform:uppercase;font-size:11px;font-weight:800;color:var(--gold)}.hero h1{font-family:"Playfair Display",serif;font-size:clamp(58px,10vw,126px);line-height:.88;margin:25px 0 20px;color:var(--gold);text-shadow:0 5px 0 #8f3b56,0 12px 45px #ff65a755}.hero h1 span{display:block;color:#fff1e8;font-size:.65em;letter-spacing:5px;margin-top:15px}.hero p{font-size:clamp(16px,2vw,21px);color:#f4dce9;max-width:620px;margin:24px auto 30px;line-height:1.65}.hero-actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap}.btn-outline{border:1px solid #ffffff65;background:#ffffff0c;border-radius:999px;padding:13px 21px;font-weight:700}.hero-meta{margin:42px auto 0;display:flex;justify-content:center;gap:30px;flex-wrap:wrap;color:#f7e5e8;font-size:13px}.hero-meta strong{color:var(--gold);display:block;font-size:15px;margin-bottom:4px}
+.marquee{background:var(--gold);color:#32172e;padding:13px 10px;text-align:center;font-size:12px;font-weight:900;letter-spacing:3px;text-transform:uppercase}
+section{padding:90px 0}.section-kicker{color:var(--pink);font-size:11px;font-weight:900;letter-spacing:3px;text-transform:uppercase}.section-title{font-family:"Playfair Display",serif;font-size:clamp(34px,5vw,55px);line-height:1.05;margin:12px 0 18px}.intro{color:var(--muted);line-height:1.8;max-width:700px;font-size:16px}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}.poster{min-height:430px;border-radius:24px;position:relative;overflow:hidden;background:linear-gradient(145deg,#a52d67,#451e55 55%,#1d1026);display:flex;align-items:center;justify-content:center;text-align:center;padding:35px;box-shadow:0 25px 70px #0006}.poster:before{content:"";position:absolute;inset:18px;border:1px solid #f5c87899;border-radius:16px}.poster:after{content:"✦  ✧  ✦";position:absolute;top:42px;color:var(--gold);letter-spacing:18px}.poster h3{font-family:"Playfair Display",serif;font-size:clamp(48px,6vw,72px);line-height:.9;color:var(--gold);text-shadow:0 4px #6b244b;position:relative}.poster small{display:block;font-family:"DM Sans";font-size:12px;letter-spacing:3px;color:white;margin-top:20px}
+.note{background:#ffffff09;border:1px solid #ffffff17;padding:22px;border-radius:16px;margin-top:25px;color:#ead8e6;line-height:1.7}.note strong{color:var(--gold)}
+.cast{background:#211326}.cast-head{text-align:center;margin-bottom:40px}.cast-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.person{background:#2c1b31;border:1px solid #ffffff12;border-radius:18px;overflow:hidden;transition:.25s}.person:hover{transform:translateY(-5px);border-color:#ef4f9166}.person-photo{height:260px;display:flex;align-items:center;justify-content:center;background:radial-gradient(circle at 50% 35%,#9b557d,#452744 65%,#24162b);font-size:68px;color:#f5c878}.person-info{padding:18px}.person-info h3{margin:0 0 5px;font-size:18px}.person-info p{margin:0;color:var(--muted);font-size:13px}
+.features{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:35px}.feature{padding:23px;border-radius:16px;background:#ffffff08;border:1px solid #ffffff13}.feature .symbol{font-size:26px}.feature h3{margin:12px 0 7px;color:var(--gold)}.feature p{margin:0;color:var(--muted);font-size:13px;line-height:1.6}
+.gallery{background:#211326}.gallery-grid{display:grid;grid-template-columns:1.2fr .8fr .8fr;gap:14px;margin-top:35px}.gallery-tile{min-height:220px;border-radius:17px;display:flex;align-items:center;justify-content:center;text-align:center;padding:20px;background:linear-gradient(135deg,#642b58,#a83c71 55%,#3b2452);color:#ffe8d1;font-family:"Playfair Display",serif;font-size:24px}.gallery-tile:nth-child(2){background:linear-gradient(135deg,#3c2c66,#a44c7d)}.gallery-tile:nth-child(3){background:linear-gradient(135deg,#8e3e53,#4c2658)}
+.ticket-section{background:radial-gradient(ellipse at 70% 20%,#54264e,#1a101e 65%)}.ticket-layout{display:grid;grid-template-columns:1fr 1fr;gap:45px;align-items:start}.show-card,.buy-card{background:#2a1a30;border:1px solid #ffffff19;border-radius:20px;padding:25px}.show-card{margin-top:25px}.show-card h3{font-family:"Playfair Display";font-size:27px;margin:0 0 10px}.show-card p{color:var(--muted);line-height:1.7}.tag{display:inline-block;border-radius:30px;background:#ef4f9126;color:#ff9dc2;padding:7px 11px;font-size:11px;font-weight:800;letter-spacing:1px}.buy-card h3{font-size:23px;margin:0 0 8px}.buy-card>p{font-size:13px;color:var(--muted);line-height:1.6}.field{margin:17px 0}.field label{display:block;font-size:12px;color:#e6d4e4;margin-bottom:8px;font-weight:700}.field input,.field select{width:100%;background:#1b1120;color:white;border:1px solid #ffffff27;border-radius:10px;padding:13px;font:inherit;outline:none}.field input:focus,.field select:focus{border-color:var(--pink)}.qty-row{display:flex;align-items:center;justify-content:space-between;gap:10px}.qty-controls{display:flex;align-items:center;gap:13px}.qty-controls button{width:32px;height:32px;border-radius:50%;border:1px solid #ffffff40;background:#ffffff0c;color:white;font-size:18px}.total{display:flex;justify-content:space-between;align-items:center;border-top:1px solid #ffffff22;padding-top:18px;margin-top:20px;font-weight:800}.total strong{font-size:25px;color:var(--gold)}.pay{width:100%;margin-top:20px;border:0;border-radius:11px;background:linear-gradient(135deg,#25d366,#128c4a);color:white;font-weight:900;padding:16px}.fine{font-size:11px!important;color:#bbaaba!important;margin-top:14px}
+.faq{max-width:800px;margin:35px auto 0}.faq details{padding:19px 0;border-bottom:1px solid #ffffff20}.faq summary{cursor:pointer;font-weight:800}.faq p{color:var(--muted);line-height:1.7;font-size:14px}
+footer{padding:45px 0;background:#100a13;border-top:1px solid #ffffff16}.footer-row{display:flex;justify-content:space-between;gap:20px;align-items:center;flex-wrap:wrap}.footer-brand{font-family:"Playfair Display";font-size:25px;color:var(--gold)}footer p{color:#bca9bc;font-size:12px;line-height:1.7}.socials{display:flex;gap:15px;color:#f5c878;font-size:13px}
+.modal{display:none;position:fixed;inset:0;background:#08050bdc;z-index:50;align-items:center;justify-content:center;padding:20px}.modal.open{display:flex}.modal-box{max-width:460px;width:100%;background:#2b1a31;border:1px solid #ffffff2a;border-radius:20px;padding:28px;text-align:center;box-shadow:0 25px 90px #0009}.modal-box h3{font-family:"Playfair Display";font-size:30px;color:var(--gold);margin:10px 0}.modal-box p{color:#e4d3e2;line-height:1.65;font-size:14px}.close{background:#ffffff13;border:1px solid #ffffff30;color:white;border-radius:30px;padding:11px 20px;margin-top:12px}
+@media(max-width:800px){nav{display:none;position:absolute;top:76px;left:0;right:0;background:#1d1022;padding:20px;flex-direction:column;align-items:stretch}.nav.open nav{display:flex}.menu{display:block}.nav-cta{display:none}.about-grid,.ticket-layout{grid-template-columns:1fr}.cast-grid{grid-template-columns:repeat(2,1fr)}.gallery-grid{grid-template-columns:1fr 1fr}.gallery-tile:first-child{grid-column:span 2}.features{grid-template-columns:1fr 1fr}.hero{min-height:600px}}
+@media(max-width:520px){.wrap{width:min(100% - 28px,1160px)}section{padding:68px 0}.cast-grid{gap:12px}.person-photo{height:190px}.person-info{padding:13px}.person-info h3{font-size:15px}.features{grid-template-columns:1fr}.gallery-grid{grid-template-columns:1fr}.gallery-tile:first-child{grid-column:auto}.hero-meta{gap:18px}.hero-meta>div{min-width:40%}.hero h1{font-size:60px}}
+</style>
+</head>
+<body>
+<header>
+ <div class="wrap nav" id="nav">
+  <a class="brand" href="#inicio">MAMASITA <span>MÍA</span></a>
+  <nav>
+   <a href="#obra">La obra</a><a href="#elenco">El elenco</a><a href="#galeria">Galería</a><a href="#funciones">Funciones</a>
+  </nav>
+  <a class="nav-cta" href="#funciones">COMPRAR ENTRADAS</a>
+  <button class="menu" onclick="document.getElementById('nav').classList.toggle('open')" aria-label="Abrir menú">☰</button>
+ </div>
+</header>
+
+<main>
+<section class="hero" id="inicio">
+ <div class="spot"></div>
+ <div class="wrap hero-content">
+  <div class="eyebrow">Una comedia musical bien cordobesa</div>
+  <h1>MAMASITA<span>MÍA</span></h1>
+  <p>El espíritu de Broadway, el corazón argentino y esa chispa cordobesa que convierte cualquier historia en un espectáculo inolvidable.</p>
+  <div class="hero-actions"><a class="btn" href="#funciones">QUIERO MIS ENTRADAS</a><a class="btn-outline" href="#obra">CONOCÉ LA OBRA</a></div>
+  <div class="hero-meta">
+   <div><strong>TEATRO ACUARIO</strong>Leandro N. Alem 48 · V.C.P.</div>
+   <div><strong>21:00 HS</strong>Una noche para cantar y reír</div>
+   <div><strong>COMEDIA MUSICAL</strong>Humor · Música · Emoción</div>
+  </div>
+ </div>
+</section>
+<div class="marquee">✦ UNA HISTORIA DE AMOR, MÚSICA Y MUCHO HUMOR CORDOBÉS ✦</div>
+
+<section id="obra">
+ <div class="wrap about-grid">
+  <div>
+   <div class="section-kicker">Mucho más que una comedia</div>
+   <h2 class="section-title">Broadway se vino<br>para Córdoba.</h2>
+   <p class="intro">“Mamasita Mía” propone una comedia musical que traslada el espíritu de Broadway al estilo bien cordobés, con el tunga-tunga desde las entrañas. Con humor, identidad local y mucha música, la obra recorre historias de encuentros, desencuentros y segundas oportunidades, celebrando ese sello propio que nos hace reconocibles en cualquier escenario y recordando que el amor, pese a todo, siempre perdura.</p>
+   <div class="note"><strong>Porque el amor nunca pasa de moda.</strong><br>Preparáte para una noche de canciones, enredos, emociones y personajes que podrían ser tus vecinos… o tu propia familia.</div>
+  </div>
+  <div class="poster"><div><h3>MAMASITA<br>MÍA<small>UNA COMEDIA MUSICAL BIEN CORDOBESA</small></h3></div></div>
+ </div>
+ <div class="wrap features">
+  <div class="feature"><div class="symbol">✦</div><h3>Humor bien nuestro</h3><p>Situaciones desopilantes, picardía y ese humor que se entiende mejor con tonada.</p></div>
+  <div class="feature"><div class="symbol">✦</div><h3>Música y emoción</h3><p>Una experiencia musical para dejarse llevar por el ritmo y las historias.</p></div>
+  <div class="feature"><div class="symbol">✦</div><h3>Segundas oportunidades</h3><p>Porque a veces la vida sorprende cuando uno menos se lo espera.</p></div>
+ </div>
+</section>
+
+<section class="cast" id="elenco">
+ <div class="wrap">
+  <div class="cast-head"><div class="section-kicker">Quienes hacen posible la magia</div><h2 class="section-title">Nuestro elenco</h2><p class="intro" style="margin:auto">Seis artistas, muchas historias y una misma pasión por el escenario.</p></div>
+  <div class="cast-grid">
+   <article class="person"><div class="person-photo">✦</div><div class="person-info"><h3>Gloria Star</h3><p>Gabriela Molina Bacile</p></div></article>
+   <article class="person"><div class="person-photo">✦</div><div class="person-info"><h3>Victoria</h3><p>Actriz · Elenco</p></div></article>
+   <article class="person"><div class="person-photo">✦</div><div class="person-info"><h3>Magali Hoffmann</h3><p>Actriz · Elenco</p></div></article>
+   <article class="person"><div class="person-photo">✦</div><div class="person-info"><h3>Raúl Contreras</h3><p>Lolo Ramos</p></div></article>
+   <article class="person"><div class="person-photo">✦</div><div class="person-info"><h3>Jenny McKena</h3><p>Javier Mullins</p></div></article>
+      <article class="person"><div class="person-photo">✦</div><div class="person-info"><h3>Sebastián Villarreal</h3><p>Lucio Cerdá</p></div></article>
+   <article class="person"><div class="person-photo">✦</div><div class="person-info"><h3>Rubén</h3><p>Marcos Ochoa</p></div></article>
+  </div>
+ </div>
+</section>
+
+<section id="galeria">
+ <div class="wrap">
+  <div class="section-kicker">Un poquito de lo que se viene</div><h2 class="section-title">La magia se vive<br>en el escenario.</h2>
+  <p class="intro">Muy pronto, fotos, videos y momentos detrás de escena de Mamasasa Mía.</p>
+  <div class="gallery-grid">
+   <div class="gallery-tile">Luces, cámara…<br>¡musical!</div><div class="gallery-tile">Risas que<br>contagian</div><div class="gallery-tile">Historias que<br>enamoran</div>
+  </div>
+ </div>
+</section>
+
+<section class="ticket-section" id="funciones">
+ <div class="wrap ticket-layout">
+  <div>
+   <div class="section-kicker">Tu próxima salida está acá</div><h2 class="section-title">La noche pide<br>teatro.</h2>
+   <p class="intro">Elegí tu lugar, prepará las ganas de pasarla bien y vení a disfrutar de una comedia musical con tonada propia.</p>
+   <div class="show-card">
+    <span class="tag">PRÓXIMA FUNCIÓN · DEMOSTRACIÓN</span>
+    <h3>Mamasasa Mía</h3>
+    <p>📍 Teatro María Castaña<br>📌 Tucumán 260, Córdoba<br>🕙 22:00 hs</p>
+    <p style="font-size:12px">La fecha y los datos de esta función son ficticios y se pueden editar.</p>
+   </div>
+  </div>
+  <div class="buy-card">
+   <h3>Comprá tus entradas</h3><p>Completá tus datos y elegí la cantidad de localidades.</p>
+   <div class="field"><label for="show">FUNCIÓN</label><select id="show"><option value="2027-02-20">Sábado 20 de febrero · 22:00 hs</option><option value="2027-02-27">Sábado 27 de febrero · 22:00 hs</option></select></div>
+   <div class="field"><label for="name">NOMBRE Y APELLIDO</label><input id="name" placeholder="Tu nombre completo"></div>
+   <div class="field"><label for="email">CORREO ELECTRÓNICO</label><input id="email" type="email" placeholder="tu@email.com"></div>
+   <div class="field"><label for="phone">NÚMERO DE WHATSAPP</label><input id="phone" type="tel" placeholder="351 123 4567" required></div>
+   <div class="field qty-row"><div><label>ENTRADAS GENERALES</label><span style="color:var(--muted);font-size:12px">$15.000 cada una</span></div><div class="qty-controls"><button type="button" onclick="changeQty(-1)">−</button><strong id="qty">2</strong><button type="button" onclick="changeQty(1)">+</button></div></div>
+   <div class="total"><span>TOTAL</span><strong id="total">$30.000</strong></div>
+   <button class="pay" onclick="demoCheckout()">CONTINUAR CON MERCADO PAGO</button>
+   <p class="fine">DEMO: este botón no realiza cobros. La integración real requiere credenciales de Mercado Pago y un backend seguro para crear y verificar los pagos.</p>
+  </div>
+ </div>
+</section>
+
+<section>
+ <div class="wrap">
+  <div style="text-align:center"><div class="section-kicker">Antes de venir</div><h2 class="section-title">Preguntas frecuentes</h2></div>
+  <div class="faq">
+   <details><summary>¿Dónde se presenta la obra?</summary><p>En el Teatro María Castaña, ubicado en Tucumán 260, Córdoba.</p></details>
+   <details><summary>¿A qué hora comienza?</summary><p>La función de ejemplo comienza a las 22:00 hs. Llegá con anticipación para ingresar con tranquilidad.</p></details>
+   <details><summary>¿Cómo completo la compra?</summary><p>Al solicitar tus entradas, se abrirá WhatsApp para enviar los datos de tu pedido a la producción. Luego, el equipo se comunicará con vos para indicarte cómo realizar el pago y confirmar la compra.</p></details>
+   <details><summary>¿Puedo comprar varias entradas?</summary><p>Sí. Podrás seleccionar la cantidad de entradas en el proceso de compra.</p></details>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="wrap footer-row">
+  <div><div class="footer-brand">MAMASASA MÍA</div><p>Una comedia musical bien cordobesa.<br>Teatro María Castaña · Córdoba, Argentina.</p></div>
+  <div class="socials"><a href="#" aria-label="Instagram">INSTAGRAM</a><a href="#funciones">ENTRADAS</a><a href="#obra">LA OBRA</a></div>
+  <p>© 2027 Mamasasa Mía · Sitio de demostración</p>
+ </div>
+</footer>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+ <div class="modal-box"><div style="font-size:40px">🎭</div><h3 id="modalTitle">¡Ya casi estás ahí!</h3><p id="modalText">Esta es una demostración de la ticketera. Todavía no se realizó ningún cobro ni se reservaron entradas. En la próxima etapa conectaremos Mercado Pago para procesar pagos reales y emitir entradas.</p><button class="close" onclick="closeModal()">ENTENDIDO</button></div>
+</div>
+<script>
+const PRICE=15000;
+let quantity=2;
+
+function money(n){
+  return n.toLocaleString('es-AR',{style:'currency',currency:'ARS',maximumFractionDigits:0});
+}
+
+function updateTotal(){
+  document.getElementById('qty').textContent=quantity;
+  document.getElementById('total').textContent=money(quantity*PRICE);
+}
+
+function changeQty(delta){
+  quantity=Math.max(1,Math.min(10,quantity+delta));
+  updateTotal();
+}
+
+function requestPurchase(){
+  const name=document.getElementById('name').value.trim();
+  const email=document.getElementById('email').value.trim();
+  const phone=document.getElementById('phone').value.trim();
+  const show=document.getElementById('show').selectedOptions[0].text;
+
+  if(!name || !email || !phone){
+    alert('Completá tu nombre y apellido, WhatsApp y correo electrónico para continuar.');
+    return;
+  }
+
+  if(!/^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$/.test(email)){
+    alert('Ingresá una dirección de correo electrónico válida.');
+    document.getElementById('email').focus();
+    return;
+  }
+
+  const message =
+    '¡Hola! Quisiera solicitar la compra de entradas para Mamasasa Mía.\\n\\n' +
+    '*DATOS DEL COMPRADOR*\\n' +
+    'Nombre y apellido: ' + name + '\\n' +
+    'WhatsApp: ' + phone + '\\n' +
+    'Correo electrónico: ' + email + '\\n\\n' +
+    '*DETALLE DE LA SOLICITUD*\\n' +
+    'Función: ' + show + '\\n' +
+    'Cantidad de entradas: ' + quantity + '\\n' +
+    'Valor por entrada: ' + money(PRICE) + '\\n' +
+    '*Total: ' + money(quantity*PRICE) + '*\\n\\n' +
+    'Quedo a la espera de información para realizar el pago y confirmar mis entradas. ¡Muchas gracias!';
+
+  const whatsappUrl='https://wa.me/5493513487409?text='+encodeURIComponent(message);
+  window.open(whatsappUrl,'_blank');
+}
+
+document.getElementById('phone').addEventListener('input',function(){
+  this.value=this.value.replace(/[^0-9+()\\s-]/g,'');
+});
+
+updateTotal();
+</script>
+</body>
+</html>
