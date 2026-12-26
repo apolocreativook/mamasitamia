@@ -13,7 +13,25 @@
 :root{--bg:#180e1c;--panel:#26162b;--pink:#ef4f91;--gold:#f5c878;--cream:#fff2df;--muted:#cbb8c9;--purple:#6e3d78}
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--cream);font-family:"DM Sans",sans-serif}a{color:inherit;text-decoration:none}button{font:inherit;cursor:pointer}.wrap{width:min(1160px,calc(100% - 40px));margin:auto}
 header{position:sticky;top:0;z-index:20;background:rgba(24,14,28,.88);backdrop-filter:blur(14px);border-bottom:1px solid #ffffff18}
-.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-family:"Playfair Display",serif;font-size:25px;font-weight:900;letter-spacing:.5px;color:var(--gold)}.brand span{color:var(--pink)}
+.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand img {
+  height: 52px;
+  width: auto;
+  display: block;
+  object-fit: contain;
+}
+
+.hero-logo {
+  margin: 25px 0 20px;
+  text-align: center;
+}
+
+.hero-logo img {
+  width: min(650px, 90%);
+  height: auto;
+  display: block;
+  margin: auto;
+  object-fit: contain;
+}
 nav{display:flex;gap:25px;align-items:center;font-size:13px;color:#eadce8}nav a:hover{color:var(--gold)}.nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;border:0;border-radius:999px;padding:13px 21px;font-weight:800;background:linear-gradient(135deg,#ff6ca7,#d9367a);color:white;box-shadow:0 8px 30px #e33b7c38}.menu{display:none;background:none;border:1px solid #ffffff35;color:white;border-radius:10px;padding:9px}
 .hero{min-height:calc(100svh - 76px);display:grid;align-items:center;position:relative;overflow:hidden;background:radial-gradient(ellipse at 50% 15%,#74365f 0,#3c1d3c 36%,#180e1c 76%)}
 .hero:before,.hero:after{content:"";position:absolute;top:-15%;width:20%;height:125%;background:linear-gradient(90deg,#210e25dd,#7a1d4c99,#210e25dd);filter:blur(18px);opacity:.8}.hero:before{left:-9%;transform:rotate(8deg)}.hero:after{right:-9%;transform:rotate(-8deg)}
@@ -23,7 +41,22 @@ nav{display:flex;gap:25px;align-items:center;font-size:13px;color:#eadce8}nav a:
 section{padding:90px 0}.section-kicker{color:var(--pink);font-size:11px;font-weight:900;letter-spacing:3px;text-transform:uppercase}.section-title{font-family:"Playfair Display",serif;font-size:clamp(34px,5vw,55px);line-height:1.05;margin:12px 0 18px}.intro{color:var(--muted);line-height:1.8;max-width:700px;font-size:16px}
 .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}.poster{min-height:430px;border-radius:24px;position:relative;overflow:hidden;background:linear-gradient(145deg,#a52d67,#451e55 55%,#1d1026);display:flex;align-items:center;justify-content:center;text-align:center;padding:35px;box-shadow:0 25px 70px #0006}.poster:before{content:"";position:absolute;inset:18px;border:1px solid #f5c87899;border-radius:16px}.poster:after{content:"✦  ✧  ✦";position:absolute;top:42px;color:var(--gold);letter-spacing:18px}.poster h3{font-family:"Playfair Display",serif;font-size:clamp(48px,6vw,72px);line-height:.9;color:var(--gold);text-shadow:0 4px #6b244b;position:relative}.poster small{display:block;font-family:"DM Sans";font-size:12px;letter-spacing:3px;color:white;margin-top:20px}
 .note{background:#ffffff09;border:1px solid #ffffff17;padding:22px;border-radius:16px;margin-top:25px;color:#ead8e6;line-height:1.7}.note strong{color:var(--gold)}
-.cast{background:#211326}.cast-head{text-align:center;margin-bottom:40px}.cast-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.person{background:#2c1b31;border:1px solid #ffffff12;border-radius:18px;overflow:hidden;transition:.25s}.person:hover{transform:translateY(-5px);border-color:#ef4f9166}.person-photo{height:260px;display:flex;align-items:center;justify-content:center;background:radial-gradient(circle at 50% 35%,#9b557d,#452744 65%,#24162b);font-size:68px;color:#f5c878}.person-info{padding:18px}.person-info h3{margin:0 0 5px;font-size:18px}.person-info p{margin:0;color:var(--muted);font-size:13px}
+.cast{background:#211326}.cast-head{text-align:center;margin-bottom:40px}.cast-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.person{background:#2c1b31;border:1px solid #ffffff12;border-radius:18px;overflow:hidden;transition:.25s}.person:hover{transform:translateY(-5px);border-color:#ef4f9166}.person-photo {
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  height: auto;
+  overflow: hidden;
+  background: #24162b;
+  border-radius: 0;
+}
+
+.person-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+  display: block;
+}.person-info{padding:18px}.person-info h3{margin:0 0 5px;font-size:18px}.person-info p{margin:0;color:var(--muted);font-size:13px}
 .features{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:35px}.feature{padding:23px;border-radius:16px;background:#ffffff08;border:1px solid #ffffff13}.feature .symbol{font-size:26px}.feature h3{margin:12px 0 7px;color:var(--gold)}.feature p{margin:0;color:var(--muted);font-size:13px;line-height:1.6}
 .gallery{background:#211326}.gallery-grid{display:grid;grid-template-columns:1.2fr .8fr .8fr;gap:14px;margin-top:35px}.gallery-tile{min-height:220px;border-radius:17px;display:flex;align-items:center;justify-content:center;text-align:center;padding:20px;background:linear-gradient(135deg,#642b58,#a83c71 55%,#3b2452);color:#ffe8d1;font-family:"Playfair Display",serif;font-size:24px}.gallery-tile:nth-child(2){background:linear-gradient(135deg,#3c2c66,#a44c7d)}.gallery-tile:nth-child(3){background:linear-gradient(135deg,#8e3e53,#4c2658)}
 .ticket-section{background:radial-gradient(ellipse at 70% 20%,#54264e,#1a101e 65%)}.ticket-layout{display:grid;grid-template-columns:1fr 1fr;gap:45px;align-items:start}.show-card,.buy-card{background:#2a1a30;border:1px solid #ffffff19;border-radius:20px;padding:25px}.show-card{margin-top:25px}.show-card h3{font-family:"Playfair Display";font-size:27px;margin:0 0 10px}.show-card p{color:var(--muted);line-height:1.7}.tag{display:inline-block;border-radius:30px;background:#ef4f9126;color:#ff9dc2;padding:7px 11px;font-size:11px;font-weight:800;letter-spacing:1px}.buy-card h3{font-size:23px;margin:0 0 8px}.buy-card>p{font-size:13px;color:var(--muted);line-height:1.6}.field{margin:17px 0}.field label{display:block;font-size:12px;color:#e6d4e4;margin-bottom:8px;font-weight:700}.field input,.field select{width:100%;background:#1b1120;color:white;border:1px solid #ffffff27;border-radius:10px;padding:13px;font:inherit;outline:none}.field input:focus,.field select:focus{border-color:var(--pink)}.qty-row{display:flex;align-items:center;justify-content:space-between;gap:10px}.qty-controls{display:flex;align-items:center;gap:13px}.qty-controls button{width:32px;height:32px;border-radius:50%;border:1px solid #ffffff40;background:#ffffff0c;color:white;font-size:18px}.total{display:flex;justify-content:space-between;align-items:center;border-top:1px solid #ffffff22;padding-top:18px;margin-top:20px;font-weight:800}.total strong{font-size:25px;color:var(--gold)}.pay{width:100%;margin-top:20px;border:0;border-radius:11px;background:linear-gradient(135deg,#25d366,#128c4a);color:white;font-weight:900;padding:16px}.fine{font-size:11px!important;color:#bbaaba!important;margin-top:14px}
@@ -69,7 +102,10 @@ footer{padding:45px 0;background:#100a13;border-top:1px solid #ffffff16}.footer-
   .feature { width: 100%; min-width: 0; }
   .cast-grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: 16px; }
   .person { width: 100%; min-width: 0; }
-  .person-photo { height: 230px; }
+.person-photo {
+  aspect-ratio: 4 / 5;
+  height: auto;
+}
   .gallery-grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: 13px; }
   .gallery-tile, .gallery-tile:first-child { grid-column: auto; min-height: 170px; }
 
@@ -101,7 +137,9 @@ footer{padding:45px 0;background:#100a13;border-top:1px solid #ffffff16}.footer-
 <body>
 <header>
  <div class="wrap nav" id="nav">
-  <a class="brand" href="#inicio">MAMASITA <span>MÍA</span></a>
+<a class="brand" href="#inicio">
+  <img src="https://raw.githubusercontent.com/apolocreativook/apolo-web/refs/heads/main/img/logo2.webp" alt="Mamasita Mía">
+</a>
   <nav>
    <a href="#obra">La obra</a><a href="#elenco">El elenco</a><a href="#galeria">Galería</a><a href="#funciones">Funciones</a>
   </nav>
@@ -115,12 +153,14 @@ footer{padding:45px 0;background:#100a13;border-top:1px solid #ffffff16}.footer-
  <div class="spot"></div>
  <div class="wrap hero-content">
   <div class="eyebrow">Una comedia musical bien cordobesa</div>
-  <h1>MAMASITA<span>MÍA</span></h1>
+<h1 class="hero-logo">
+  <img src="https://raw.githubusercontent.com/apolocreativook/apolo-web/refs/heads/main/img/logo2.webp" alt="Mamasita Mía">
+</h1>
   <p>El espíritu de Broadway, el corazón argentino y esa chispa cordobesa que convierte cualquier historia en un espectáculo inolvidable.</p>
   <div class="hero-actions"><a class="btn" href="#funciones">QUIERO MIS ENTRADAS</a><a class="btn-outline" href="#obra">CONOCÉ LA OBRA</a></div>
   <div class="hero-meta">
    <div><strong>TEATRO ACUARIO</strong>Leandro N. Alem 48 · V.C.P.</div>
-   <div><strong>21:00 HS</strong>Una noche para cantar y reír</div>
+   <div><strong>LUNES 21:00 HS | MARTES 22:30 HS</strong>Una noche para cantar y reír</div>
    <div><strong>COMEDIA MUSICAL</strong>Humor · Música · Emoción</div>
   </div>
  </div>
@@ -148,13 +188,27 @@ footer{padding:45px 0;background:#100a13;border-top:1px solid #ffffff16}.footer-
  <div class="wrap">
   <div class="cast-head"><div class="section-kicker">Quienes hacen posible la magia</div><h2 class="section-title">Nuestro elenco</h2><p class="intro" style="margin:auto">Seis artistas, muchas historias y una misma pasión por el escenario.</p></div>
   <div class="cast-grid">
-   <article class="person"><div class="person-photo">✦</div><div class="person-info"><h3>Gloria Star</h3><p>Gabriela Molina Bacile</p></div></article>
-   <article class="person"><div class="person-photo">✦</div><div class="person-info"><h3>Victoria</h3><p>Actriz · Elenco</p></div></article>
-   <article class="person"><div class="person-photo">✦</div><div class="person-info"><h3>Magali Hoffmann</h3><p>Actriz · Elenco</p></div></article>
-   <article class="person"><div class="person-photo">✦</div><div class="person-info"><h3>Raúl Contreras</h3><p>Lolo Ramos</p></div></article>
-   <article class="person"><div class="person-photo">✦</div><div class="person-info"><h3>Jenny McKena</h3><p>Javier Mullins</p></div></article>
-      <article class="person"><div class="person-photo">✦</div><div class="person-info"><h3>Sebastián Villarreal</h3><p>Lucio Cerdá</p></div></article>
-   <article class="person"><div class="person-photo">✦</div><div class="person-info"><h3>Rubén</h3><p>Marcos Ochoa</p></div></article>
+   <article class="person"><div class="person-photo">
+  <img src="https://raw.githubusercontent.com/apolocreativook/apolo-web/refs/heads/main/img/mamasita/gaby.webp" alt="Gloria Star">
+</div><div class="person-info"><h3>Gloria Star</h3><p>Gabriela Molina Bacile</p></div></article>
+   <article class="person"><div class="person-photo">
+  <img src="https://raw.githubusercontent.com/apolocreativook/apolo-web/refs/heads/main/img/mamasita/vico.webp" alt="Gloria Star">
+</div><div class="person-info"><h3>Rosita</h3><p>Victoria Álvarez</p></div></article>
+   <article class="person"><div class="person-photo">
+  <img src="https://raw.githubusercontent.com/apolocreativook/apolo-web/refs/heads/main/img/mamasita/maga.webp" alt="Gloria Star">
+</div><div class="person-info"><h3>Sofía</h3><p>Magali Hoffmann</p></div></article>
+   <article class="person"><div class="person-photo">
+  <img src="https://raw.githubusercontent.com/apolocreativook/apolo-web/refs/heads/main/img/mamasita/lolo.webp" alt="Gloria Star">
+</div><div class="person-info"><h3>Raúl Contreras</h3><p>Lolo Ramos</p></div></article>
+   <article class="person"><div class="person-photo">
+  <img src="https://raw.githubusercontent.com/apolocreativook/apolo-web/refs/heads/main/img/mamasita/javi.webp" alt="Gloria Star">
+</div><div class="person-info"><h3>Tania</h3><p>Jenny MacKena</p></div></article>
+   <article class="person"><div class="person-photo">
+  <img src="https://raw.githubusercontent.com/apolocreativook/apolo-web/refs/heads/main/img/mamasita/lucio.webp" alt="Gloria Star">
+</div><div class="person-info"><h3>Sebastián Villarreal</h3><p>Lucio Cerdá</p></div></article>
+   <article class="person"><div class="person-photo">
+  <img src="https://raw.githubusercontent.com/apolocreativook/apolo-web/refs/heads/main/img/mamasita/marcos.webp" alt="Gloria Star">
+</div><div class="person-info"><h3>Bruno Gonzales </h3><p>Emme Ochoa</p></div></article>
   </div>
  </div>
 </section>
@@ -175,15 +229,16 @@ footer{padding:45px 0;background:#100a13;border-top:1px solid #ffffff16}.footer-
    <div class="section-kicker">Tu próxima salida está acá</div><h2 class="section-title">La noche pide<br>teatro.</h2>
    <p class="intro">Elegí tu lugar, prepará las ganas de pasarla bien y vení a disfrutar de una comedia musical con tonada propia.</p>
    <div class="show-card">
-    <span class="tag">PRÓXIMA FUNCIÓN · DEMOSTRACIÓN</span>
+    <span class="tag">PRÓXIMA FUNCIÓN · ESTRENO</span>
     <h3>Mamasita Mía</h3>
-    <p>📍 Teatro Acuario<br>📌 Leandro N. Alem 480, Villa Carlos Paz, Córdoba<br>🕙 21:00 hs</p>
+        <p>Martes 05 de enero</p>
+    <p>📍 Teatro Acuario<br>📌 Leandro N. Alem 480, Villa Carlos Paz, Córdoba<br>🕙 22:30 hs</p>
     <p style="font-size:12px">¡No te quedes afuera! Solicitá tus entradas y vení a vivir Mamasita Mía..</p>
    </div>
   </div>
   <div class="buy-card">
    <h3>Comprá tus entradas</h3><p>Completá tus datos y elegí la cantidad de localidades.</p>
-   <div class="field"><label for="show">FUNCIÓN</label><select id="show"><option value="2027-02-20">Martes 05 de Enero · 21:00 hs</option><option value="2027-02-27">Lunes 11 de Enero · 21:00 hs</option><option value="2027-02-27">Martes 12 de Enero · 21:00 hs</option><option value="2027-02-20">Lunes 18 de Enero · 21:00 hs</option><option value="2027-02-27">Martes 19 de Enero · 21:00 hs</option><option value="2027-02-20">Lunes 25 de Enero · 21:00 hs</option><option value="2027-02-27">Martes 26 de Enero · 21:00 hs</option></select></div>
+   <div class="field"><label for="show">FUNCIÓN</label><select id="show"><option value="2027-02-20">Martes 05 de Enero · 22:30 hs</option><option value="2027-02-27">Lunes 11 de Enero · 21:00 hs</option><option value="2027-02-27">Martes 12 de Enero · 22:30 hs</option><option value="2027-02-20">Lunes 18 de Enero · 21:00 hs</option><option value="2027-02-27">Martes 19 de Enero · 22:30 hs</option><option value="2027-02-20">Lunes 25 de Enero · 21:00 hs</option><option value="2027-02-27">Martes 26 de Enero · 22:30 hs</option></select></div>
    <div class="field"><label for="name">NOMBRE Y APELLIDO</label><input id="name" placeholder="Tu nombre completo"></div>
    <div class="field"><label for="email">CORREO ELECTRÓNICO</label><input id="email" type="email" placeholder="tu@email.com"></div>
    <div class="field"><label for="phone">NÚMERO DE WHATSAPP</label><input id="phone" type="tel" placeholder="351 123 4567" required></div>
@@ -200,9 +255,9 @@ footer{padding:45px 0;background:#100a13;border-top:1px solid #ffffff16}.footer-
   <div style="text-align:center"><div class="section-kicker">Antes de venir</div><h2 class="section-title">Preguntas frecuentes</h2></div>
   <div class="faq">
    <details><summary>¿Dónde se presenta la obra?</summary><p>En el Teatro Acuario, ubicado en el corazón de Villa Carlos Paz, en Leandro N. Alem 48.</p></details>
-   <details><summary>¿A qué hora comienza?</summary><p>La función de Mamasita mia comienza a las 21:00 hs. Llegá con anticipación para ingresar con tranquilidad.</p></details>
+   <details><summary>¿A qué hora comienza?</summary><p>La función de Mamasita mia comienza a las 21:00 hs. los días lunes, y 22:30 los dias martes. Llegá con anticipación para ingresar con tranquilidad.</p></details>
    <details><summary>¿Cómo completo la compra?</summary><p>Al solicitar tus entradas, se abrirá WhatsApp para enviar los datos de tu pedido a la producción. Luego, el equipo se comunicará con vos para indicarte cómo realizar el pago y confirmar la compra.</p></details>
-   <details><summary>¿Puedo comprar varias entradas?</summary><p>Sí. Podrás seleccionar la cantidad de entradas en el proceso de compra.</p></details>
+   <details><summary>¿Puedo comprar varias entradas?</summary><p>Sí. Podrás seleccionar la cantidad de entradas que vos quieras y necesites durante el proceso de compra.</p></details>
   </div>
  </div>
 </section>
